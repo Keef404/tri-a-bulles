@@ -8,9 +8,9 @@ Mesure du temps d'exécution d'un tri à bulles optimisé, écrit en C et en Pyt
 
 SAÉ 1.02, BUT Informatique 1re année, IUT de Créteil-Vitry (UPEC), 2024-2025.
 
-## Équipe
+## Équipe et rôle
 
-Projet réalisé en équipe (groupe 6).
+Projet réalisé en équipe (groupe 6), dans lequel j'ai tenu un rôle important.
 
 ## Stack
 
